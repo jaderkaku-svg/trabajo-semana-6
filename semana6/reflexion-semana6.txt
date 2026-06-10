@@ -1,0 +1,8 @@
+¿Por qué es importante que las plataformas tecnológicas puedan recibir reportes o información enviada por los ciudadanos de forma estructurada?
+
+es importante que las plataformas tecnológicas puedan recibir reportes o información enviada por los ciudadanos de forma estructurada porque esto
+ permite organizar mejor los datos y analizarlos de manera más rápida y eficiente. Cuando la información se envía siguiendo un formato definido, 
+ se reducen los errores y las confusiones. Además, facilita que las autoridades o instituciones identifiquen problemas, necesidades o situaciones que
+  requieren atención. También ayuda a tomar decisiones basadas en información clara y confiable. De esta manera, se mejora la comunicación entre los
+   ciudadanos y las entidades responsables. Asimismo, permite hacer seguimiento a los casos reportados y brindar respuestas más oportunas. En general,
+    una información estructurada contribuye a una gestión más eficiente, transparente y ordenada de los servicios y recursos.
